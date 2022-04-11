@@ -1,0 +1,1 @@
+Este projeto tem como finalidade realizar o desafio front-end criado pela empresa [Credere](https://github.com/meucredere/frontend-test)
